@@ -5,7 +5,7 @@
   &nbsp;·&nbsp;
   <a href="https://isaacsworld.vercel.app/projects"><code>[ ./projects ]</code></a>
   &nbsp;·&nbsp;
-  <a href="mailto:uihyeon.kim03@gmail.com"><code>[ mailto://uihyeon ]</code></a>
+  <a href="mailto:uihyeon.kim03@gmail.com"><code>[ mailto://uihyeon.kim03@gmail.com ]</code></a>
 </p>
 
 ```text
