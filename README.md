@@ -1,22 +1,3 @@
-```text
-┌─[ tty0 :: isaac@isaacsworld ]────────────────────────[ 40.91°N 74.07°W ]─┐
-│                                                                          │
-│  $ ssh isaacuhkim@world.2026 --mono --raw                                │
-│  [ok] session_init // software.eng · philosophy · accessibility          │
-│                                                                          │
-│           _                                    __     _                  │
-│          (_) _____  ____ _  ____ _  _____     / /__  (_) ____ ___        │
-│         / / / ___/ / __ `/ / __ `/ / ___/    / //_/ / / / __ `__ \       │
-│        / / (__  ) / /_/ / / /_/ / / /__     / ,<   / / / / / / / /       │
-│       /_/ /____/  \__,_/  \__,_/  \___/    /_/|_| /_/ /_/ /_/ /_/        │
-│                                                                          │
-│            · . ░▒  ::  isaacsworld // archive '26  ::  ▒░ . ·            │
-│                                                                          │
-│  isaac@tty0:~$ ./enter_world --init _                                    │
-│                                                                          │
-└─[ mode: raw/ascii :: @isaacuhkim ]──────────────────[ rev.2026 // 0x00 ]─┘
-```
-
 <p align="center">
   <a href="https://isaacsworld.vercel.app/front"><code>[ ./front ↗ ]</code></a>
   &nbsp;·&nbsp;
@@ -58,28 +39,28 @@ isaac@world:~$ cat ~/dossier.nfo
 ```text
 isaac@world:~$ tree ~/stack/ && cat ~/coursework.log
 
-┌─[ 01 // LANGUAGES ]───────────────┐  ┌─[ 02 // FRAMEWORKS ]──────────────┐
-│ ├─ C / C++                        │  │ ├─ React · Next.js                │
-│ ├─ Go                             │  │ ├─ Node.js                        │
-│ ├─ Swift                          │  │ ├─ Flask                          │
-│ ├─ Python                         │  │ ├─ Spring Boot                    │
-│ ├─ Java                           │  │ ├─ SwiftUI                        │
-│ ├─ TypeScript / JS                │  │ ├─ Electron · Three.js            │
-│ └─ SQL · Bash · HTML/CSS          │  │ └─ Tailwind · Bootstrap           │
-└───────────────────────────────────┘  └───────────────────────────────────┘
-┌─[ 03 // CLOUD & DATA ]────────────┐  ┌─[ 04 // AI & SYSTEMS ]────────────┐
-│ ├─ AWS (EC2)                      │  │ ├─ LLM / RAG Pipelines            │
-│ ├─ Google Cloud                   │  │ ├─ OpenAI API                     │
-│ ├─ Cloudflare                     │  │ ├─ Fetch.ai Agents                │
-│ ├─ Firebase                       │  │ ├─ Distributed Systems            │
-│ ├─ Oracle DB                      │  │ ├─ Operating Systems              │
-│ ├─ MongoDB                        │  │ ├─ Machine Learning               │
-│ └─ GraphQL                        │  │ └─ Graphics & Vision              │
-└───────────────────────────────────┘  └───────────────────────────────────┘
-┌─[ COURSEWORK.LOG ]───────────────────────────────────────────────────────┐
-│ > OS · Distributed Systems (Go) · Web Systems · DSA · Machine Learning   │
-│ > Image Processing & Graphics · AI App Dev                               │
-└──────────────────────────────────────────────────────────────────────────┘
+┌─[ 01 // LANGUAGES ]───────────────┐  ┌─[ 02 // FRAMEWORKS ]──────────────┐     .              o
+│ ├─ C / C++                        │  │ ├─ React · Next.js                │         .:-==-:.
+│ ├─ Go                             │  │ ├─ Node.js                        │       .-=+*###*+=-.
+│ ├─ Swift                          │  │ ├─ Flask                          │     .-=*#%@@@@@%#*=-.
+│ ├─ Python                         │  │ ├─ Spring Boot                    │    .-*#%@#*+++*#@%#*-.
+│ ├─ Java                           │  │ ├─ SwiftUI                        │    :*#%@*=-:::-=*@%#*:
+│ ├─ TypeScript / JS                │  │ ├─ Electron · Three.js            │    =*#%@%#*+++*#%@%#*=
+│ └─ SQL · Bash · HTML/CSS          │  │ └─ Tailwind · Bootstrap           │    `~-=+*#%@@@%#*+=-~`
+└───────────────────────────────────┘  └───────────────────────────────────┘      .:  \ #%# /  :.
+┌─[ 03 // CLOUD & DATA ]────────────┐  ┌─[ 04 // AI & SYSTEMS ]────────────┐     (  \  )#%#(  /  )
+│ ├─ AWS (EC2)                      │  │ ├─ LLM / RAG Pipelines            │      )  ) :*#*: (  (
+│ ├─ Google Cloud                   │  │ ├─ OpenAI API                     │     (  (   =+=   )  )
+│ ├─ Cloudflare                     │  │ ├─ Fetch.ai Agents                │      \  )  :+:  )  /
+│ ├─ Firebase                       │  │ ├─ Distributed Systems            │       )  \  |  /  (
+│ ├─ Oracle DB                      │  │ ├─ Operating Systems              │      (    ) : (    )
+│ ├─ MongoDB                        │  │ ├─ Machine Learning               │       )  (  .  )  :
+│ └─ GraphQL                        │  │ └─ Graphics & Vision              │      :    )   (    .
+└───────────────────────────────────┘  └───────────────────────────────────┘       .  (     )
+┌─[ COURSEWORK.LOG ]───────────────────────────────────────────────────────┐           )   (
+│ > OS · Distributed Systems (Go) · Web Systems · DSA · Machine Learning   │          (     :
+│ > Image Processing & Graphics · AI App Dev                               │           :    .
+└──────────────────────────────────────────────────────────────────────────┘           .        o
 ```
 
 <p align="center">
