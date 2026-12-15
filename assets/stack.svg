@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="Technical Stack Specification Matrix">
+  <rect x="0" y="0" width="900" height="268" fill="#09090A"/>
+  <rect x="12" y="12" width="876" height="244" fill="#0C0C0D" stroke="#5E5E62" stroke-width="1.5"/>
+
+  <line x1="12" y1="42" x2="888" y2="42" stroke="#36363A" stroke-width="1"/>
+  <rect x="12" y="12" width="218" height="30" fill="#ECEBE6"/>
+  <text x="26" y="30.5" fill="#09090A" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">TECHNICAL SPECIFICATION</text>
+  <text x="246" y="30.5" fill="#6C6B67" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2">MATRIX // STACK &amp; CORE SYSTEMS</text>
+  <text x="874" y="30.5" fill="#6C6B67" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2" text-anchor="end">REV. 2026</text>
+
+  <line x1="12" y1="71" x2="888" y2="71" stroke="#36363A" stroke-width="1"/>
+
+  <rect x="13.0" y="43" width="217.0" height="28" fill="#121214"/>
+  <text x="26.0" y="60.5" fill="#F7F6F1" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.1">01 // LANGUAGES</text>
+  <rect x="26.0" y="85.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="90.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">C / C++</text>
+  <rect x="26.0" y="105.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="110.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Go</text>
+  <rect x="26.0" y="125.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="130.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Swift</text>
+  <rect x="26.0" y="145.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="150.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Python</text>
+  <rect x="26.0" y="165.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="170.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Java</text>
+  <rect x="26.0" y="185.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="190.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">TypeScript / JS</text>
+  <rect x="26.0" y="205.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="37.0" y="210.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">SQL · Bash · HTML/CSS</text>
+  <line x1="231.0" y1="42" x2="231.0" y2="228" stroke="#36363A" stroke-width="1"/>
+  <rect x="232.0" y="43" width="217.0" height="28" fill="#121214"/>
+  <text x="245.0" y="60.5" fill="#F7F6F1" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.1">02 // FRAMEWORKS</text>
+  <rect x="245.0" y="85.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="90.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">React · Next.js</text>
+  <rect x="245.0" y="105.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="110.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Node.js</text>
+  <rect x="245.0" y="125.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="130.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Flask</text>
+  <rect x="245.0" y="145.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="150.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Spring Boot</text>
+  <rect x="245.0" y="165.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="170.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">SwiftUI</text>
+  <rect x="245.0" y="185.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="190.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Electron · Three.js</text>
+  <rect x="245.0" y="205.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="256.0" y="210.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Tailwind · Bootstrap</text>
+  <line x1="450.0" y1="42" x2="450.0" y2="228" stroke="#36363A" stroke-width="1"/>
+  <rect x="451.0" y="43" width="217.0" height="28" fill="#121214"/>
+  <text x="464.0" y="60.5" fill="#F7F6F1" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.1">03 // CLOUD &amp; DATA</text>
+  <rect x="464.0" y="85.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="90.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">AWS (EC2)</text>
+  <rect x="464.0" y="105.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="110.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Google Cloud</text>
+  <rect x="464.0" y="125.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="130.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Cloudflare</text>
+  <rect x="464.0" y="145.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="150.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Firebase</text>
+  <rect x="464.0" y="165.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="170.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Oracle DB</text>
+  <rect x="464.0" y="185.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="190.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">MongoDB</text>
+  <rect x="464.0" y="205.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="475.0" y="210.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">GraphQL</text>
+  <line x1="669.0" y1="42" x2="669.0" y2="228" stroke="#36363A" stroke-width="1"/>
+  <rect x="670.0" y="43" width="217.0" height="28" fill="#121214"/>
+  <text x="683.0" y="60.5" fill="#F7F6F1" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.1">04 // AI &amp; SYSTEMS</text>
+  <rect x="683.0" y="85.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="90.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">LLM / RAG Pipelines</text>
+  <rect x="683.0" y="105.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="110.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">OpenAI API</text>
+  <rect x="683.0" y="125.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="130.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Fetch.ai Agents</text>
+  <rect x="683.0" y="145.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="150.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Distributed Systems</text>
+  <rect x="683.0" y="165.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="170.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Operating Systems</text>
+  <rect x="683.0" y="185.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="190.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Machine Learning</text>
+  <rect x="683.0" y="205.0" width="4" height="4" fill="#6C6B67"/>
+  <text x="694.0" y="210.0" fill="#ECEBE6" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.2">Graphics &amp; Vision</text>
+
+  <line x1="12" y1="228" x2="888" y2="228" stroke="#36363A" stroke-width="1"/>
+  <text x="26" y="246" fill="#6C6B67" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="0.8">COURSEWORK:</text>
+  <text x="108" y="246" fill="#A9A8A3" font-family="'SFMono-Regular', 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="0.4">OS · Distributed Systems (Go) · Web Systems · DSA · Machine Learning · Image Processing &amp; Graphics · AI App Dev</text>
+</svg>
